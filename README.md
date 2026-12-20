@@ -1,6 +1,6 @@
 # MongoDB Query Plan Advisor
 
-SEG2102 Database Management Systems Final Assessment. Authors: [Yesha, Michelle, Adriana]
+SEG2102 Database Management Systems Final Assessment. Authors: Yesha, Michelle, Adriana
 
 An offline, sample-based plan advisor for MongoDB. It estimates the selectivity of two range
 predicates from a small random sample of the data, predicts the execution time of each candidate
